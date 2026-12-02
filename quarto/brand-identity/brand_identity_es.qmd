@@ -1,0 +1,101 @@
+---
+lang: es
+format:
+   pdf:
+     documentclass: article
+     classoption: [twoside]
+     fontsize: 11pt
+     pdf-engine: pdflatex
+     number-sections: true
+     include-in-header: _header.tex
+     pdf-engine-opts:
+      - "-shell-escape"
+---
+\pagenumbering{gobble}
+
+\begin{titlepage}
+\thispagestyle{empty}
+
+
+% Elementos decorativos
+\begin{tikzpicture}[remember picture,overlay]
+
+    % Franja superior azul marino
+    \fill[stathubnavy]
+        (current page.north west)
+        rectangle
+        ([yshift=-0.6cm]current page.north east);
+
+    % Acento superior turquesa
+    \fill[stathubturquoise]
+        ([yshift=-0.6cm]current page.north west)
+        rectangle
+        ([yshift=-0.8cm]current page.north east);
+
+    % Banda inferior azul marino
+    \fill[stathubnavy]
+        (current page.south west)
+        rectangle
+        ([yshift=1cm]current page.south east);
+
+    % Acento inferior azul rey
+    \fill[stathubblue]
+        ([xshift=-6cm]current page.south east)
+        rectangle
+        ([yshift=1cm]current page.south east);
+
+    % Acento inferior turquesa
+    \fill[stathubturquoise]
+        ([xshift=-2cm]current page.south east)
+        rectangle
+        ([yshift=1cm]current page.south east);
+
+\end{tikzpicture}
+
+% Logo
+
+\begin{center}
+    \includesvg[height=7cm]{stathub}
+\end{center}
+
+\vspace{2cm}
+
+% Título
+\noindent
+{\color{stathubturquoise}\rule{2cm}{3pt}}
+
+\vspace{0.5cm}
+
+\noindent
+{\sffamily\bfseries\color{stathubnavy}
+\fontsize{36}{42}\selectfont
+Guía de identidad\\
+de marca\par}
+
+\vspace{0.5cm}
+
+\noindent
+{\sffamily\large\color{stathubgray}
+Identidad visual y lineamientos organizacionales\par}
+
+\vfill
+
+% Información del documento
+\noindent
+{\sffamily\color{stathubgray}
+Versión 1.0\\
+Noviembre de 2026\par}
+
+\vspace{-0.5cm}
+
+\end{titlepage}
+
+\cleardoublepage
+
+\pagenumbering{arabic}
+
+\pagestyle{stathub}
+\fancyhead[LO]{\rule[0ex]{0pt}{0ex}\LARGE\textbf{Guía de identidad de marca}}
+
+{{< include _1_content_es.qmd >}}
+

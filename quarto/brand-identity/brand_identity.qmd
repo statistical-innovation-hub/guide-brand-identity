@@ -1,0 +1,100 @@
+---
+lang: en
+format:
+   pdf:
+     documentclass: article
+     classoption: [twoside]
+     fontsize: 11pt
+     pdf-engine: pdflatex
+     number-sections: true
+     include-in-header: _header.tex
+     pdf-engine-opts:
+      - "-shell-escape"
+---
+\pagenumbering{gobble}
+
+\begin{titlepage}
+\thispagestyle{empty}
+
+
+% Decorative elements
+\begin{tikzpicture}[remember picture,overlay]
+
+    % Top navy stripe
+    \fill[stathubnavy]
+        (current page.north west)
+        rectangle
+        ([yshift=-0.6cm]current page.north east);
+
+    % Top turquoise accent
+    \fill[stathubturquoise]
+        ([yshift=-0.6cm]current page.north west)
+        rectangle
+        ([yshift=-0.8cm]current page.north east);
+
+    % Bottom navy band
+    \fill[stathubnavy]
+        (current page.south west)
+        rectangle
+        ([yshift=1cm]current page.south east);
+
+    % Bottom royal blue accent
+    \fill[stathubblue]
+        ([xshift=-6cm]current page.south east)
+        rectangle
+        ([yshift=1cm]current page.south east);
+
+    % Bottom turquoise accent
+    \fill[stathubturquoise]
+        ([xshift=-2cm]current page.south east)
+        rectangle
+        ([yshift=1cm]current page.south east);
+
+\end{tikzpicture}
+
+% Logo
+
+\begin{center}
+    \includesvg[height=7cm]{stathub}
+\end{center}
+
+\vspace{2cm}
+
+% Title
+\noindent
+{\color{stathubturquoise}\rule{2cm}{3pt}}
+
+\vspace{0.5cm}
+
+\noindent
+{\sffamily\bfseries\color{stathubnavy}
+\fontsize{36}{42}\selectfont
+Brand Identity\\
+Guide\par}
+
+\vspace{0.5cm}
+
+\noindent
+{\sffamily\large\color{stathubgray}
+Visual identity and organizational guidelines\par}
+
+\vfill
+
+% Document information
+\noindent
+{\sffamily\color{stathubgray}
+Version 1.0\\
+November 2026\par}
+
+\vspace{-0.5cm}
+
+\end{titlepage}
+
+\cleardoublepage
+
+\pagenumbering{arabic}
+
+\pagestyle{stathub}
+
+{{< include _1_content.qmd >}}
+

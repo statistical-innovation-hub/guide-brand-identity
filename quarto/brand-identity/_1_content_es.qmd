@@ -1,0 +1,385 @@
+Esta guía establece la identidad organizacional y visual de StatHub, y define los principios que rigen su representación en comunicaciones, plataformas digitales, productos de investigación y recursos computacionales. Su propósito es asegurar una identidad coherente, consistente y reconocible en todas las actividades y publicaciones de la comunidad.
+
+# Identidad organizacional
+
+StatHub (Statistical Innovation Hub) es una iniciativa académica, dirigida por profesores, dedicada al desarrollo, la coordinación y la difusión de proyectos que aplican métodos estadísticos y computacionales a problemas científicos, tecnológicos y sociales. Promueve una comunidad basada en la investigación colaborativa, el pensamiento innovador y la exploración de nuevas aplicaciones de la estadística.
+
+StatHub también ofrece un marco organizacional común para una amplia variedad de proyectos estadísticos. Su organización en GitHub proporciona una infraestructura digital compartida para repositorios de proyectos, plantillas, documentación y herramientas computacionales, promoviendo la colaboración, la reproducibilidad y la continuidad entre generaciones sucesivas de colaboradores.
+
+## Nombre y uso
+
+El nombre completo de la iniciativa es **Statistical Innovation Hub**. El nombre abreviado, **StatHub**, combina *Stat*, en referencia a la estadística, con *Hub*, que refleja la convergencia de personas, proyectos, ideas y recursos. Se utiliza como nombre principal en las comunicaciones de la organización, las plataformas digitales y los elementos de identidad visual. El nombre deberá escribirse **StatHub**, con S y H mayúsculas y sin espacios.
+
+## Contexto institucional
+
+StatHub se desarrolla en el entorno académico del Tecnológico de Monterrey y comparte su compromiso con la investigación, la innovación y la colaboración. Las referencias a las afiliaciones institucionales y el uso de nombres, logotipos y otros elementos de identidad visual de la universidad deberán reflejar con precisión la naturaleza de las relaciones institucionales correspondientes y cumplir con los lineamientos institucionales aplicables.
+
+# Identificadores gráficos
+
+Los identificadores gráficos de StatHub comprenden un conjunto de elementos visuales complementarios que ofrecen una representación reconocible de la organización en distintos medios y contextos. Incluyen el logo completo, el logo abreviado, el monograma y el logotipo, cada uno con un propósito comunicativo específico, dentro de un lenguaje visual común.
+
+## Logo completo
+
+El logo completo combina el monograma, el logotipo y el nombre completo de la organización. Su composición establece una jerarquía visual entre el símbolo gráfico, el nombre abreviado y el subtítulo descriptivo *Statistical Innovation Hub*.
+
+\begin{center}
+\includesvg[height=2.5cm]{stathub}
+\end{center}
+
+El logo completo constituye la representación gráfica más integral de StatHub. Es el identificador preferido para comunicaciones formales, informes de investigación, carteles, presentaciones y otras aplicaciones en las que resulte adecuado incluir el nombre completo de la organización o en las que el público aún no esté familiarizado con StatHub.
+
+## Logo abreviado
+
+El logo abreviado combina el monograma y el logotipo sin el subtítulo descriptivo. Conserva las principales características visuales del logo completo y ofrece una representación más compacta de la organización.
+
+\begin{center}
+\includesvg[height=2.3cm]{short_stathub}
+\end{center}
+
+Es adecuado para comunicaciones recurrentes, documentación de repositorios, sitios web y otras aplicaciones en las que el nombre completo de la organización ya sea conocido o se prefiera una representación gráfica más concisa.
+
+## Monograma
+
+El monograma combina las iniciales **S** y **H** en un símbolo geométrico unificado. Ambas letras se presentan en azul marino, mientras que una gráfica de barras ascendentes en turquesa se integra en la parte inferior de la S, representando los datos, el análisis estadístico y la transformación de la información en conocimiento útil.
+
+\begin{center}
+\includesvg[height=1.5cm]{icon_stathub}
+\end{center}
+
+El monograma funciona como el principal identificador simbólico de StatHub. Su geometría compacta permite utilizarlo de manera independiente en aplicaciones con espacio limitado o en las que no se requiere un identificador textual, como avatares de GitHub, iconos de sitio web e iconos digitales.
+
+## Logotipo
+
+El logotipo ofrece una representación tipográfica distintiva del nombre StatHub mediante letras contemporáneas, sin remates y en negrita. La distinción entre **Stat** en azul marino y **Hub** en azul rey enfatiza las dos componentes del nombre y conserva su unidad como una sola palabra.
+
+\begin{center}
+\includesvg[height=1.2cm]{wordmark_stathub}
+\end{center}
+
+El logotipo es adecuado para encabezados horizontales, barras de navegación, composiciones de documentos y otras aplicaciones que requieren un identificador textual compacto. Las formas de las letras se conservan como contornos vectoriales y son independientes de la tipografía utilizada en los documentos de la organización.
+
+## Lineamientos de reproducción
+
+Los identificadores gráficos deben reproducirse fielmente, conservando sus proporciones, geometría, formas de las letras, asignaciones de color y espaciado relativo originales. No se permiten distorsiones, cambios de color, reorganizaciones ni la adición de efectos decorativos.
+
+La elección del identificador gráfico debe responder al contexto comunicativo, el espacio disponible, el tamaño de reproducción y los requisitos de legibilidad. Se debe mantener un área libre adecuada alrededor de cada identificador para preservar su integridad visual y distinguirlo de los elementos circundantes.
+
+## Fondos y legibilidad
+
+Los identificadores gráficos están diseñados principalmente para su reproducción sobre fondos blancos o de colores claros. Se prefieren los archivos con fondo transparente cuando la superficie circundante proporciona suficiente contraste y no interfiere con su integridad visual. Las versiones con fondo blanco pueden utilizarse cuando se necesita un fondo controlado para garantizar la legibilidad.
+
+Se deberán evitar los fondos visualmente complejos. Cuando el tamaño de reproducción disponible comprometa la legibilidad de un identificador, deberá seleccionarse una configuración más sencilla.
+
+# Sistema de color
+
+El sistema de color de StatHub establece un lenguaje visual consistente en las comunicaciones de la organización, las interfaces digitales, los productos de investigación y las visualizaciones estadísticas. Comprende tres paletas, cada una con una función específica dentro del sistema.
+
+La paleta principal de la marca define la identidad cromática de StatHub y establece sus principales colores distintivos. La paleta de colores complementarios amplía la gama cromática disponible para atender distintos propósitos comunicativos y analíticos. La paleta de colores neutros proporciona la base para la jerarquía visual, la composición y la legibilidad.
+
+En conjunto, estas paletas ofrecen un sistema de color coherente y flexible que contribuye tanto a la identidad organizacional de StatHub como a la comunicación eficaz de la información.
+
+## Paleta principal de la marca
+
+La paleta principal de la marca define la identidad cromática distintiva de StatHub y constituye la referencia principal para su representación visual.
+
+El azul marino establece la base visual de la identidad, mientras que el azul rey aporta diferenciación y énfasis. El turquesa funciona como un acento distintivo asociado con el carácter estadístico de la organización. El gris pizarra complementa los colores cromáticos y sirve de apoyo para la tipografía y la información secundaria.
+
+El uso de estos colores se extiende más allá de los identificadores gráficos para establecer continuidad visual en las comunicaciones de la organización, los documentos, las presentaciones y los recursos digitales. Su protagonismo relativo puede variar según la aplicación, manteniendo una identidad visual reconocible y coherente.
+
+```{=latex}
+\par\medskip
+\noindent\makebox[\linewidth][c]{%
+\begin{minipage}{0.90\linewidth}
+\sffamily
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{082653}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Azul marino\par}
+{\footnotesize HEX: \#082653\par RGB: 8, 38, 83\par}
+{\footnotesize\color{black!70} Identidad principal\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{0750E5}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Azul rey\par}
+{\footnotesize HEX: \#0750E5\par RGB: 7, 80, 229\par}
+{\footnotesize\color{black!70} Identidad secundaria\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{00B9C9}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Turquesa\par}
+{\footnotesize HEX: \#00B9C9\par RGB: 0, 185, 201\par}
+{\footnotesize\color{black!70} Acento estadístico\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{53606B}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Gris pizarra\par}
+{\footnotesize HEX: \#53606B\par RGB: 83, 96, 107\par}
+{\footnotesize\color{black!70} Apoyo tipográfico\par}
+\end{minipage}%
+\end{minipage}%
+}
+\par\medskip
+```
+
+## Paleta de colores complementarios
+
+La paleta de colores complementarios amplía la gama cromática del sistema de color de StatHub y proporciona mayor flexibilidad en ilustraciones, presentaciones, interfaces digitales y gráficas estadísticas.
+
+Estos colores contribuyen a diferenciar elementos visuales, comunicar distinciones semánticas y representar información. El verde esmeralda puede utilizarse para indicar resultados positivos; el ámbar, para destacar información relevante o advertencias; el rojo coral, para identificar excepciones o aportar contraste; y el violeta, para introducir distinciones cromáticas adicionales.
+
+Los colores complementarios buscan enriquecer el lenguaje visual de StatHub sin competir con la paleta principal de la marca. Su selección y protagonismo relativo deben responder al propósito comunicativo o analítico de cada aplicación. No sustituyen los colores originales de los identificadores gráficos.
+
+```{=latex}
+\par\medskip
+\noindent\makebox[\linewidth][c]{%
+\begin{minipage}{0.90\linewidth}
+\sffamily
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{169B78}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Verde esmeralda\par}
+{\footnotesize HEX: \#169B78\par RGB: 22, 155, 120\par}
+{\footnotesize\color{black!70} Resultados positivos\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{E5A823}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Ámbar\par}
+{\footnotesize HEX: \#E5A823\par RGB: 229, 168, 35\par}
+{\footnotesize\color{black!70} Énfasis y advertencias\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{D95C59}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Rojo coral\par}
+{\footnotesize HEX: \#D95C59\par RGB: 217, 92, 89\par}
+{\footnotesize\color{black!70} Excepciones y contraste\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{7955B5}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Violeta\par}
+{\footnotesize HEX: \#7955B5\par RGB: 121, 85, 181\par}
+{\footnotesize\color{black!70} Categorías adicionales\par}
+\end{minipage}%
+\end{minipage}%
+}
+\par\medskip
+```
+
+## Paleta de colores neutros
+
+La paleta de colores neutros proporciona la base visual para organizar y presentar la información. Estos colores establecen jerarquía, estructura y legibilidad en documentos, presentaciones, interfaces digitales y gráficas estadísticas.
+
+El gris carbón aporta contraste para el texto y las superficies oscuras, mientras que el gris frío sirve de apoyo para elementos gráficos secundarios y anotaciones. El gris claro se destina a bordes, líneas de cuadrícula y divisiones visuales sutiles, mientras que el azul hielo proporciona un fondo claro para paneles y áreas de contenido.
+
+Los neutros de apoyo complementan las paletas principal y complementaria, permitiendo que los colores cromáticos conserven su protagonismo visual. Su uso debe promover la claridad, el equilibrio y la consistencia sin introducir distracciones visuales innecesarias.
+
+```{=latex}
+\par\medskip
+\noindent\makebox[\linewidth][c]{%
+\begin{minipage}{0.90\linewidth}
+\sffamily
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{202B38}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Gris carbón\par}
+{\footnotesize HEX: \#202B38\par RGB: 32, 43, 56\par}
+{\footnotesize\color{black!70} Texto y superficies oscuras\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{A8B3BF}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Gris frío\par}
+{\footnotesize HEX: \#A8B3BF\par RGB: 168, 179, 191\par}
+{\footnotesize\color{black!70} Gráficos y anotaciones\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{E2E8F0}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Gris claro\par}
+{\footnotesize HEX: \#E2E8F0\par RGB: 226, 232, 240\par}
+{\footnotesize\color{black!70} Bordes y cuadrículas\par}
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{.235\linewidth}
+\definecolor{localSwatch}{HTML}{F0F5FA}
+\setlength{\fboxsep}{0pt}
+\noindent\fcolorbox{gray!25}{localSwatch}{\rule{0pt}{1.0cm}\rule{\dimexpr\linewidth-2\fboxrule\relax}{0pt}}\par
+\vspace{4pt}
+{\small\bfseries Azul hielo\par}
+{\footnotesize HEX: \#F0F5FA\par RGB: 240, 245, 250\par}
+{\footnotesize\color{black!70} Fondos y paneles\par}
+\end{minipage}%
+\end{minipage}%
+}
+\par\medskip
+```
+
+## El color en la visualización estadística
+
+El color en las gráficas estadísticas cumple un propósito analítico, además de contribuir a la consistencia visual. La elección de la paleta depende de la estructura de la variable representada y de la interpretación prevista de la gráfica. Los siguientes ejemplos proponen paletas para representaciones categóricas, secuenciales y divergentes. Sus valores son ilustrativos y no corresponden a observaciones empíricas.
+
+**Paletas categóricas.** Los distintos tonos permiten diferenciar categorías sin implicar un orden inherente. El siguiente ejemplo utiliza siete colores cromáticos de las paletas principal y complementaria. Las etiquetas de las categorías proporcionan un medio adicional de identificación.
+
+```{=latex}
+\begin{center}
+\begin{tikzpicture}[x=0.95cm,y=0.045cm,font=\sffamily\small]
+\draw[gray!25] (0,0) -- (7.8,0);
+\node[left] at (0,0) {0};
+\draw[gray!25] (0,25) -- (7.8,25);
+\node[left] at (0,25) {25};
+\draw[gray!25] (0,50) -- (7.8,50);
+\node[left] at (0,50) {50};
+\draw[gray!25] (0,75) -- (7.8,75);
+\node[left] at (0,75) {75};
+\draw[gray!25] (0,100) -- (7.8,100);
+\node[left] at (0,100) {100};
+\definecolor{barcolor0}{HTML}{082653}
+\fill[barcolor0] (0.25,0) rectangle (0.85,65);
+\node[below] at (0.55,0) {A};
+\definecolor{barcolor1}{HTML}{0750E5}
+\fill[barcolor1] (1.25,0) rectangle (1.85,90);
+\node[below] at (1.55,0) {B};
+\definecolor{barcolor2}{HTML}{00B9C9}
+\fill[barcolor2] (2.25,0) rectangle (2.85,55);
+\node[below] at (2.55,0) {C};
+\definecolor{barcolor3}{HTML}{169B78}
+\fill[barcolor3] (3.25,0) rectangle (3.85,78);
+\node[below] at (3.55,0) {D};
+\definecolor{barcolor4}{HTML}{E5A823}
+\fill[barcolor4] (4.25,0) rectangle (4.85,42);
+\node[below] at (4.55,0) {E};
+\definecolor{barcolor5}{HTML}{D95C59}
+\fill[barcolor5] (5.25,0) rectangle (5.85,62);
+\node[below] at (5.55,0) {F};
+\definecolor{barcolor6}{HTML}{7955B5}
+\fill[barcolor6] (6.25,0) rectangle (6.85,85);
+\node[below] at (6.55,0) {G};
+\draw[gray] (0,100) -- (0,0) -- (7.8,0);
+\node[rotate=90] at (-1.0,50) {Valor ilustrativo};
+\end{tikzpicture}
+\end{center}
+```
+
+**Paletas secuenciales.** Una progresión ordenada de luminosidad representa valores crecientes de una variable cuantitativa u ordinal. La paleta secuencial azul progresa del azul hielo al azul marino, con tonos más oscuros que representan valores más altos.
+
+```{=latex}
+\begin{center}
+\begin{tikzpicture}[x=1.35cm,y=1cm,font=\sffamily\small]
+\definecolor{seqcolor0}{HTML}{F0F5FA}
+\fill[seqcolor0] (0,0) rectangle (1,0.65);
+\definecolor{seqcolor1}{HTML}{C4D9FA}
+\fill[seqcolor1] (1,0) rectangle (2,0.65);
+\definecolor{seqcolor2}{HTML}{83AEF5}
+\fill[seqcolor2] (2,0) rectangle (3,0.65);
+\definecolor{seqcolor3}{HTML}{407AEE}
+\fill[seqcolor3] (3,0) rectangle (4,0.65);
+\definecolor{seqcolor4}{HTML}{0750E5}
+\fill[seqcolor4] (4,0) rectangle (5,0.65);
+\definecolor{seqcolor5}{HTML}{082653}
+\fill[seqcolor5] (5,0) rectangle (6,0.65);
+\draw[gray!40] (0,0) rectangle (6,0.65);
+\node[anchor=north west] at (0,-0.08) {Valores menores};
+\node[anchor=north east] at (6,-0.08) {Valores mayores};
+\end{tikzpicture}
+\end{center}
+```
+
+**Paletas divergentes.** Dos secuencias de tonos contrastantes convergen en un color neutro de referencia. Esta paleta es adecuada para representar desviaciones respecto de un valor de referencia significativo, como el cero, y no para divisiones arbitrarias de una distribución. En este ejemplo, el coral representa desviaciones negativas y el azul representa desviaciones positivas.
+
+```{=latex}
+\begin{center}
+\begin{tikzpicture}[x=1.35cm,y=1cm,font=\sffamily\small]
+\definecolor{divcolor0}{HTML}{D95C59}
+\fill[divcolor0] (0,0) rectangle (1,0.65);
+\definecolor{divcolor1}{HTML}{EBA09E}
+\fill[divcolor1] (1,0) rectangle (2,0.65);
+\definecolor{divcolor2}{HTML}{F6D6D5}
+\fill[divcolor2] (2,0) rectangle (3,0.65);
+\definecolor{divcolor3}{HTML}{F0F5FA}
+\fill[divcolor3] (3,0) rectangle (4,0.65);
+\definecolor{divcolor4}{HTML}{C4D9FA}
+\fill[divcolor4] (4,0) rectangle (5,0.65);
+\definecolor{divcolor5}{HTML}{6495F0}
+\fill[divcolor5] (5,0) rectangle (6,0.65);
+\definecolor{divcolor6}{HTML}{0750E5}
+\fill[divcolor6] (6,0) rectangle (7,0.65);
+\draw[gray!40] (0,0) rectangle (7,0.65);
+\node[anchor=north west] at (0,-0.08) {Negativo};
+\node[anchor=north] at (3.5,-0.08) {Referencia};
+\node[anchor=north east] at (7,-0.08) {Positivo};
+\end{tikzpicture}
+\end{center}
+```
+
+El uso semántico del verde, el ámbar y el coral en las interfaces debe mantenerse consistente dentro de cada aplicación. Sin embargo, en las gráficas estadísticas, las asignaciones de color deben responder al significado de las variables y no deben sugerir que una categoría es deseable o indeseable, salvo que esa interpretación esté justificada.
+
+## Accesibilidad y legibilidad
+
+El color no debe ser el único medio para comunicar información esencial. Las gráficas estadísticas deben utilizar etiquetas directas, símbolos, tipos de línea u otras distinciones visuales cuando corresponda. Las combinaciones de texto y fondo deben proporcionar un contraste adecuado, y los elementos gráficos deben seguir siendo distinguibles en el tamaño de reproducción previsto.
+
+Las paletas ampliadas y de visualización son especificaciones propuestas. Antes de adoptarlas en plantillas compartidas para generar gráficas, deberán evaluarse en cuanto a las deficiencias de la visión del color, el orden perceptual, el contraste y la reproducción en escala de grises.
+
+# Lineamientos de uso
+
+Los identificadores gráficos y el sistema de color deberán aplicarse de manera consistente en los recursos y las comunicaciones de la organización, teniendo en cuenta el propósito, el público y el medio de cada aplicación.
+
+## Plataformas digitales
+
+El monograma deberá utilizarse como avatar de la organización en GitHub, mientras que el logo completo o abreviado podrá emplearse en el archivo README del perfil de la organización, los repositorios de proyectos, los sitios web y la documentación digital, según el espacio disponible y el contexto comunicativo.
+
+La paleta principal de la marca debe establecer continuidad visual entre los recursos digitales, mientras que los colores complementarios y los colores neutros deben utilizarse para distinguir elementos funcionales y organizar la información.
+
+## Productos de investigación
+
+La identidad de StatHub podrá incorporarse en informes de investigación, publicaciones científicas, carteles, presentaciones y otros productos de investigación cuando resulte apropiado y lo permitan los lineamientos editoriales e institucionales aplicables.
+
+La selección de colores en las gráficas estadísticas deberá priorizar la claridad analítica, la interpretación precisa y la accesibilidad por encima de la concordancia visual con la marca.
+
+La identidad de StatHub complementa, y no sustituye, las afiliaciones de los autores, las marcas institucionales y los agradecimientos requeridos.
+
+## Comunicaciones de la organización
+
+Los anuncios, las presentaciones y los materiales promocionales de la organización deben mantener un lenguaje visual consistente mediante la selección adecuada de identificadores gráficos y colores.
+
+Se prefiere el logo completo para presentar StatHub a nuevos públicos, mientras que el logo abreviado, el monograma o el logotipo pueden utilizarse en contextos en los que la identidad de la organización ya sea conocida.
+
+# Gestión y mantenimiento de la marca
+
+Esta guía constituye la referencia para el uso, la preservación y el desarrollo de la identidad de StatHub. Los identificadores gráficos, las especificaciones de color y los lineamientos de aplicación aquí establecidos deberán mantenerse de manera consistente en los recursos y las comunicaciones de la organización.
+
+El sistema de identidad podrá evolucionar en respuesta a las necesidades de la organización. Cualquier modificación o adición deberá reflejarse de manera consistente en los archivos maestros correspondientes y en las versiones posteriores de esta guía.
